@@ -1,0 +1,5 @@
+spec:
+  template:
+    metadata:
+      labels:
+        app: backend  # <--- THIS MUST MATCH THE SELECTOR IN THE SERVICE ABOVE
